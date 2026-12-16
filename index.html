@@ -158,7 +158,7 @@ const projs=[
  {t:"KWH-Coin",m:"Energieinformatik · SoSe 2025 · Team aus 4",d:"Kryptowährung für Überschussstrom: Die Mining-Schwierigkeit folgt dem Strompreis (SMARD-API). Mein Anteil: Schwierigkeitsberechnung, Transaktionen, Merkle Root, Multithreading, Tests.",g:["Python","Flask","Kryptografie"],u:"https://github.com/David-Trieu/KWH-OTH-Project"},
  {t:"HowTo – Tutorial-Plattform",m:"Softwareentwicklung · WiSe 2024/25 · Team aus 4",d:"Plattform für Video-Tutorials mit OAuth2-Login, Zwei-Faktor-Authentifizierung, WebSocket-Chat und Bewertungen. Mein Anteil: Tutorials, Kategorien, Bewertungen, Verlauf, Meldefunktion, Admin-Audit, REST-API.",g:["Java","Spring Boot","Spring Security","Thymeleaf"],u:"https://github.com/David-Trieu/HowTo"},
  {t:"Formel-1-Datenanalyse",m:"Business Intelligence · WiSe 2024/25 · Note 1,0",d:"14 CSV-Dateien der Formel-1-Historie als Stern- und Schneeflockenschema modelliert, sechs interaktive Dashboards inklusive direktem Fahrervergleich.",g:["Qlik Sense","Datenmodellierung"]},
- {t:"Data Warehouse: Wirtschaft und Wahlverhalten",m:"Datawarehouse · SoSe 2025 · Einzelprojekt · Note 1,0",d:"Wahlumfragen aus Bund und 16 Ländern mit DAX- und MSCI-World-Kursen verknüpft. Analyse per SQL mit Window-Funktionen und Korrelationen, Dashboards in Power BI.",g:["Exasol","SQL","Power BI"]},
+ {t:"Data Warehouse: Wirtschaft und Wahlverhalten",m:"Datawarehouse · SoSe 2025 · Einzelprojekt · Note 1,0 · seitdem weiterentwickelt",d:"Hängen DAX, MSCI World, Arbeitslosigkeit und Inflation mit den Wahlumfragen zusammen? Ursprünglich mit Exasol und Power BI, heute als Python-Pipeline mit Sternschema in DuckDB, Zeitversatz-Analyse, Vorhersagemodell und interaktivem Dashboard, das sich jede Woche selbst aktualisiert.",g:["Python","DuckDB","SQL","scikit-learn","Power BI"],u:"https://github.com/David-Trieu/wirtschaft-und-wahlen",l:"https://david-trieu.github.io/wirtschaft-und-wahlen/"},
  {t:"Points of Interest mit Karte",m:"Webentwicklung · SoSe 2023 · Einzelprojekt",d:"Full-Stack-App zum Sammeln von Orten auf einer interaktiven Karte, mit Login, Bildupload, REST-API mit Swagger-Doku und Statistiken.",g:["SvelteKit","TypeScript","hapi.js","MongoDB"],u:"https://github.com/David-Trieu/kasd-assignment-with-svelte"}
 ];
 const skills=[
@@ -171,7 +171,7 @@ const skills=[
  ["Zertifikate","Exasol Certified Associate (02/2026) · Hochvolt-Qualifikation Level S und 1E (DGUV 209-093, 02/2025) · Führerschein Klasse B"]
 ];
 document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div class="when">${j.w}</div><div><h3>${j.t}<small>${j.r}</small></h3>${j.l.length?`<ul>${j.l.map(x=>`<li>${x}</li>`).join('')}</ul>`:""}</div></div>`).join('');
-document.getElementById('projs').innerHTML=projs.map(p=>`<article class="card"><h3>${p.t}</h3><div class="meta">${p.m}</div><p>${p.d}</p><div class="tags">${p.g.map(x=>`<span>${x}</span>`).join('')}</div>${p.u?`<a class="more" href="${p.u}">Code auf GitHub →</a>`:''}</article>`).join('');
+document.getElementById('projs').innerHTML=projs.map(p=>`<article class="card"><h3>${p.t}</h3><div class="meta">${p.m}</div><p>${p.d}</p><div class="tags">${p.g.map(x=>`<span>${x}</span>`).join('')}</div>${p.l?`<a class="more" href="${p.l}">Live-Dashboard →</a> `:''}${p.u?`<a class="more" href="${p.u}">Code auf GitHub →</a>`:''}</article>`).join('');
 document.getElementById('skills').innerHTML=skills.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('');
 }
 </script>
