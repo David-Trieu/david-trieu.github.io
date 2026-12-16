@@ -1,2 +1,5 @@
 # david-trieu.github.io
-This is a test for github pages.
+
+Persönliche Website von David Trieu: Software, Daten und KI für Automotive und Motorsport.
+
+Live: https://david-trieu.github.io
