@@ -3,76 +3,137 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%2312151b%27/%3E%3Crect x=%277%27 y=%2720%27 width=%2718%27 height=%275%27 fill=%27%23d1141f%27/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231d2125%27/%3E%3Cpath d=%27M5 22 L11 14 L15 18 L21 9 L27 12%27 stroke=%27%23d4111c%27 stroke-width=%273%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
 <title>David Trieu – Software, Daten und KI</title>
-<meta name="claude:search" content="Persönliche Portfolio-Website eines Informatikers mit Schwerpunkt Software, Daten und KI im Motorsport und in der Automobilindustrie. Zeigt Berufserfahrung, Projekte mit Links zu GitHub, Kenntnisse und Kontakt. Heller, klarer Aufbau mit einer roten Telemetrie-Linie als Titelbild, ähnlich einem Online-Lebenslauf.">
+<meta name="claude:search" content="Persönliche Portfolio-Website eines Informatikers für Software, Daten und KI im Motorsport. Der Werdegang erscheint als Rennstrecke (Shanghai, Monza, Spa, Suzuka, Silverstone, Hockenheim im Wechsel), auf der ein Auto Runden fährt; jede Station ist eine Kurve, darunter Erfahrung, Projekte mit Live-Dashboards, Kenntnisse und Kontakt. Titangrauer Kopfbereich, breite Archivo-Schrift, rotes Rennauto; wie ein Online-Lebenslauf.">
 <meta name="description" content="David Trieu, Informatiker (B.Sc.): Software, Daten und KI für Automotive und Motorsport.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;650&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1115);--soft:light-dark(#eef0f2,#1b1f26);--ink:light-dark(#12151b,#eef0f3);--mute:light-dark(#5d636e,#a4abb6);--line:light-dark(#e4e6ea,#2a2f38);--red:light-dark(#d1141f,#ff4b55);--track:light-dark(#eceef1,#232831)}
+:root{
+ color-scheme:light dark;
+ --titan:light-dark(#dfe1df,#1d2124);
+ --page:light-dark(#f3f4f2,#15181b);
+ --ink:light-dark(#1d2125,#e8eaea);
+ --mute:light-dark(#545b62,#9ca3a9);
+ --line:light-dark(#c9cdcc,#33393e);
+ --red:light-dark(#d4111c,#ff4d53);
+ --lane:light-dark(#cfd2d0,#2a2f33);
+}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:64px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;font-feature-settings:"cv11","ss01";-webkit-font-smoothing:antialiased;overflow-x:clip}
-h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;margin:0;letter-spacing:-.02em}
-a{color:inherit;text-underline-offset:3px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:400 17px/1.55 Archivo,system-ui,sans-serif;font-variation-settings:"wdth" 96;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+a{color:inherit;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:4px}
 :focus-visible{outline:2px solid var(--red);outline-offset:3px}
-.w{max-width:1180px;margin:0 auto;padding:0 24px}
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .w{display:flex;align-items:center;gap:22px;height:56px;overflow-x:auto;font-size:14.5px}
-nav b{font-family:"Inter Tight";font-weight:600;font-size:16px;margin-right:auto;white-space:nowrap}
+.w{max-width:1200px;margin:0 auto;padding:0 28px}
+
+/* Navigation */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--titan) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:26px;height:58px;overflow-x:auto;font-size:15px}
+nav b{font-weight:700;font-variation-settings:"wdth" 118;font-size:16px;margin-right:auto;white-space:nowrap}
 nav a{text-decoration:none;color:var(--mute);font-weight:500;white-space:nowrap}
-nav a:hover{color:var(--red)}
-header .w{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:88px;padding-bottom:24px}
-.role{color:var(--red);font-weight:600;font-size:15px;margin-bottom:16px}
-header h1{font-size:clamp(38px,5.4vw,66px);font-weight:650;line-height:1.02;letter-spacing:-.03em}
-header p.lead{font-size:clamp(17px,1.7vw,19px);color:var(--mute);max-width:34em;margin:24px 0 32px}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;height:44px;padding:0 20px;border-radius:22px;font-weight:500;font-size:15px;text-decoration:none;border:1px solid var(--ink);color:var(--ink)}
-.btn:hover{background:var(--soft)}
-.btn.p{background:var(--red);border-color:var(--red);color:#fff}.btn.p:hover{filter:brightness(1.08);background:var(--red)}
-header .w+.w{display:block;padding-top:0;padding-bottom:0}
-svg.track{width:100%;height:auto;display:block}
-.trk{stroke:var(--track)}.lbl{fill:var(--mute)}.pin{fill:var(--ink)}.tele{stroke:var(--ink);opacity:.35}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:1px solid var(--ink);margin-top:56px}
-.figs div{padding:16px 20px 20px 0;margin-right:20px;border-right:1px solid var(--line)}
-.figs div:last-child{border-right:0}
-.figs strong{display:block;white-space:nowrap;font-family:"Inter Tight";font-weight:600;font-size:clamp(22px,2.3vw,30px);letter-spacing:-.02em;color:var(--red);line-height:1.15}
-.figs span{display:block;color:var(--mute);font-size:14px;margin-top:4px}
-section{padding:80px 0;border-top:1px solid var(--line)}
-section.first{border-top:0;padding-top:24px}
-.sec{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px 48px}
-h2{font-size:clamp(26px,3vw,34px);font-weight:600;line-height:1.1}
-.sec>h2{position:sticky;top:88px;align-self:start}
-h3{font-size:19px;font-weight:600;line-height:1.25}
-.job{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:24px;padding:24px 0;border-top:1px solid var(--line)}
-.job:first-child{border-top:1px solid var(--ink);padding-top:20px}
-.when{color:var(--mute);font-size:14.5px;font-variant-numeric:tabular-nums;padding-top:2px}
-.job h3 small{display:block;font-family:Inter;font-weight:400;font-size:15px;color:var(--mute);margin-top:4px;letter-spacing:0}
-.job ul{margin:12px 0 0;padding-left:18px}
-.job li{margin:4px 0}.job li::marker{color:var(--red)}
-.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:12px 40px;padding:28px 0;border-top:1px solid var(--line)}
-.proj:first-child{border-top:1px solid var(--ink);padding-top:22px}
-.proj .meta{color:var(--mute);font-size:14.5px;margin-top:6px}
-.proj p{margin:0 0 14px}
-.tags{display:flex;flex-wrap:wrap;gap:6px}
-.tags span{font-size:13px;padding:2px 10px;border-radius:99px;background:var(--soft);color:var(--ink)}
-.links{display:flex;gap:20px;flex-wrap:wrap;margin-top:16px}
-.links a{font-weight:500;color:var(--red);text-decoration:none;font-size:15px}
-.links a:hover{text-decoration:underline}
-.skills{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);margin:0;border-top:1px solid var(--ink)}
-.skills dt,.skills dd{padding:14px 0;border-bottom:1px solid var(--line)}
-.skills dt{font-weight:600}
-.skills dd{margin:0;color:var(--mute)}
-.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-.contact a{height:44px;display:inline-flex;align-items:center;padding:0 18px;border:1px solid var(--line);border-radius:22px;text-decoration:none;font-weight:500}
-.contact a:hover{border-color:var(--red);color:var(--red)}
-footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mute);font-size:14px}
-@media(max-width:820px){header .w{grid-template-columns:minmax(0,1fr);padding-top:48px}.sec,.job,.proj,.skills{grid-template-columns:minmax(0,1fr)}.sec>h2{position:static}.job,.proj{gap:6px}.skills dt{border-bottom:0;padding-bottom:0}.skills dd{padding-top:4px}.figs div{border-right:0;border-bottom:1px solid var(--line);margin-right:0}section{padding:56px 0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.trace{animation:none!important;stroke-dashoffset:0!important}}
-.trace{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.4s ease-out .2s forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
+nav a:hover{color:var(--ink)}
+
+/* Kopf */
+header{background:var(--titan);padding:84px 0 0;border-bottom:1px solid var(--line)}
+.role{color:var(--mute);font-weight:500;font-size:16px}
+header h1{font-size:clamp(40px,6.6vw,92px);font-weight:780;font-variation-settings:"wdth" 122;line-height:.96;letter-spacing:-.025em;margin:18px 0 0;max-width:13ch;text-wrap:balance}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 56px;align-items:end;margin-top:40px}
+.intro p{font-size:clamp(18px,1.6vw,20px);max-width:40em;line-height:1.5}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;height:46px;padding:0 22px;border-radius:4px;font-weight:600;font-size:15.5px;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);white-space:nowrap}
+.btn:hover{background:var(--ink);color:var(--titan)}
+.btn.p{background:var(--ink);color:var(--titan)}
+.btn.p:hover{background:var(--red);border-color:var(--red);color:#fff}
+
+/* Die Runde: Stationen als Kurven, ein Auto fährt durch */
+.lap{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:24px 48px;align-items:center;margin:56px 0 0;padding-bottom:48px}
+.track{display:block;width:100%;height:auto;overflow:visible}
+.track .tarmac{fill:none;stroke:var(--lane);stroke-width:24;stroke-linejoin:round}
+.track .edge{fill:none;stroke:var(--ink);stroke-width:1.5;opacity:.35}
+.track .ideal{fill:none;stroke:var(--red);stroke-width:2;opacity:.0}
+.track .start line{stroke:var(--ink);stroke-width:4;stroke-dasharray:4 4}
+.track text{fill:var(--mute);font:500 20px Archivo,sans-serif;font-variation-settings:"wdth" 85}
+.track .st circle{fill:var(--titan);stroke:var(--ink);stroke-width:2.5;transition:fill .2s,stroke .2s}
+.track .st text.k{fill:var(--ink);font-weight:700;font-size:18px;text-anchor:middle;dominant-baseline:central}
+.track .st text.n{fill:var(--ink);font-weight:650;font-size:24px}
+.track .st.on circle{fill:var(--red);stroke:var(--red)}
+.track .st.on text.k{fill:#fff}
+.track .st.on text.n{fill:var(--red)}
+.track a{cursor:pointer}
+.track a:focus-visible{outline:none}.track a:focus-visible circle{stroke:var(--red);stroke-width:4}
+.car .body{fill:var(--red)}.car .wing,.car .tyre{fill:var(--ink)}.car .cock{fill:var(--ink)}.car .susp{stroke:var(--ink);stroke-width:1.2}.car .halo{fill:none;stroke:var(--titan);stroke-width:1.2}
+.panel{border-top:3px solid var(--red);padding-top:16px}
+#station{min-height:190px}
+.track .tag rect{fill:var(--ink)}
+.track .tag text{fill:var(--titan);font:780 28px Archivo,sans-serif;font-variation-settings:"wdth" 112;font-variant-numeric:tabular-nums;text-anchor:middle;dominant-baseline:central}
+.track .tag .u{font-weight:500;font-size:17px}
+.panel .k{color:var(--mute);font-size:15px}
+.tname{font-weight:700;font-variation-settings:"wdth" 112;font-size:clamp(18px,1.8vw,22px);letter-spacing:-.01em;margin-bottom:4px}
+.track.in .tarmac,.track.in .edge{animation:lay 1s cubic-bezier(.5,0,.2,1)}
+@keyframes lay{from{stroke-dashoffset:var(--L)}}
+.track .tarmac,.track .edge{stroke-dasharray:var(--L) var(--L)}
+.track.in .st{animation:fadein .4s .7s backwards}
+@keyframes fadein{from{opacity:0}}
+.track .trail{fill:none;stroke:var(--red);stroke-width:5;stroke-linecap:round;opacity:.55}
+.track .ring{fill:none;stroke:var(--red);stroke-width:3;transform-box:fill-box;transform-origin:center;animation:ring .9s ease-out forwards}
+@keyframes ring{from{transform:scale(1);opacity:.9}to{transform:scale(3.2);opacity:0}}
+.panel h3{font-size:clamp(24px,2.4vw,30px);font-weight:760;font-variation-settings:"wdth" 112;margin-top:0;line-height:1.1}
+.panel p{margin-top:8px;color:var(--mute);font-size:16px}
+.panel .when{margin-top:10px;padding:0;color:var(--ink);font-size:16px}
+.panel .ctl{display:flex;gap:18px;align-items:center;margin-top:20px;font-size:15px}
+.panel .ctl a{font-weight:600}
+
+/* Abschnitte */
+section{padding:88px 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.sec{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px 56px}
+h2{font-size:clamp(28px,3vw,38px);font-weight:760;font-variation-settings:"wdth" 118;letter-spacing:-.02em;line-height:1.05}
+.sec>h2{position:sticky;top:92px;align-self:start}
+h3{font-size:21px;font-weight:680;font-variation-settings:"wdth" 104;line-height:1.2;letter-spacing:-.01em}
+.sub{display:block;font-size:15.5px;font-weight:400;color:var(--mute);margin-top:4px;font-variation-settings:"wdth" 96;letter-spacing:0}
+.when{color:var(--mute);font-size:15px;font-variant-numeric:tabular-nums;font-variation-settings:"wdth" 85;padding-top:3px}
+
+.job{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:24px;padding:26px 0;border-top:1px solid var(--line);scroll-margin-top:80px}
+.job:first-child{border-top:2px solid var(--ink)}
+.job:target h3{color:var(--red)}
+.job ul{margin:12px 0 0;padding-left:18px;max-width:68ch}
+.job li{margin:5px 0}.job li::marker{color:var(--red)}
+
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:12px 44px;padding:30px 0;border-top:1px solid var(--line)}
+.proj:first-child{border-top:2px solid var(--ink)}
+.proj p{max-width:62ch}
+.stack{margin-top:12px;font-size:15px;color:var(--mute);font-variation-settings:"wdth" 85}
+.links{display:flex;gap:22px;flex-wrap:wrap;margin-top:14px}
+.links a{font-weight:600;font-size:15.5px}
+.links a.live{color:var(--red);text-decoration-color:currentColor}
+
+.skills{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);margin:0;border-top:2px solid var(--ink)}
+.skills dt,.skills dd{padding:15px 0;border-bottom:1px solid var(--line)}
+.skills dt{font-weight:650;font-variation-settings:"wdth" 104}
+.skills dd{margin:0;max-width:66ch}
+
+.contact p{max-width:58ch}
+.contact .btns{margin-top:24px}
+footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--mute);font-size:14px}
+
+@media(max-width:860px){
+ header{padding-top:52px}
+ .intro{grid-template-columns:minmax(0,1fr);margin-top:28px}
+ .lap{grid-template-columns:minmax(0,1fr);margin-top:36px}
+ .track text.n,.track .start text{display:none}
+ .track .st circle{r:24px}
+ #station{min-height:150px}
+ .sec,.job,.proj,.skills{grid-template-columns:minmax(0,1fr)}
+ .sec>h2{position:static}
+ .job,.proj{gap:6px}
+ .skills dt{border-bottom:0;padding-bottom:0}.skills dd{padding-top:4px}
+ section{padding:60px 0}
+}
+@media(max-width:520px){nav b{display:none}nav .w{gap:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track .st circle{transition:none}.track.in .tarmac,.track.in .edge,.track.in .st,.track .ring{animation:none}.track .trail,.track .tag{display:none}}
 </style>
 </head>
 <body>
@@ -80,38 +141,28 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mute);fo
 
 <header>
  <div class="w">
-  <div>
-   <div class="role">Informatiker (B.Sc.) für IT, Datenanalyse und KI</div>
-   <h1>Turning code and curiosity into innovation on track and in tech.</h1>
-   <p class="lead">Mit Daten Autos schneller und Werke besser machen: Ich entwickle Software und Datenplattformen für Motorsport und Automobilindustrie, aktuell mit Palantir Foundry und KI-Automatisierung bei Audi Formula Racing.</p>
+  <div class="role">David Trieu, Informatiker (B.Sc.) für IT, Datenanalyse und KI</div>
+  <h1>Turning code and curiosity into innovation on track and in tech.</h1>
+  <div class="intro">
+   <p>Ich will mit Daten Autos schneller und Werke besser machen. Dafür entwickle ich Software und Datenplattformen für Motorsport und Automobilindustrie, derzeit bei Audi Formula Racing mit Palantir Foundry und KI.</p>
    <div class="btns">
     <a class="btn p" href="#projekte">Projekte ansehen</a>
     <a class="btn" href="lebenslauf.pdf">Lebenslauf (PDF)</a>
    </div>
   </div>
-  <svg class="track" viewBox="0 0 520 380" role="img" aria-label="Stilisierte Rennstrecke mit Geschwindigkeitskurve">
-   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M90 300 C40 300 30 230 80 210 L210 160 C250 145 250 100 215 85 C180 70 175 40 215 35 L400 35 C470 35 490 90 450 130 L390 190 C360 220 380 250 420 255 C480 262 485 330 430 335 L120 335 C100 335 95 318 90 300Z" class="trk" stroke-width="22"/>
-    <path d="M90 300 C40 300 30 230 80 210 L210 160 C250 145 250 100 215 85 C180 70 175 40 215 35 L400 35 C470 35 490 90 450 130 L390 190 C360 220 380 250 420 255 C480 262 485 330 430 335 L120 335 C100 335 95 318 90 300Z" stroke="currentColor" style="color:var(--red)" stroke-width="3" class="trace"/>
-   </g>
-   <g font-family="Inter,sans-serif" font-size="13" class="lbl">
-    <circle cx="215" cy="35" r="5" class="pin"/><text x="225" y="22">Kurve 1</text>
-    <circle cx="450" cy="130" r="5" class="pin"/><text x="372" y="112">DRS-Zone</text>
-    <circle cx="80" cy="210" r="5" class="pin"/><text x="22" y="190">Telemetrie</text>
-   </g>
-   <polyline points="150,290 180,282 210,288 240,262 270,270 300,248 330,256 360,236 390,246" fill="none" class="tele" stroke-width="2"/>
-  </svg>
- </div>
- <div class="w">
-  <div class="figs">
-   <div><strong>1,3</strong><span>Bachelorarbeit: Data Mesh auf Palantir Foundry</span></div>
-   <div><strong>1,8</strong><span>B.Sc. Informatik, OTH Regensburg</span></div>
-  </div>
+
+  <figure class="lap">
+   <div class="tcol"><div class="tname" id="tname" aria-live="polite"></div>
+   <svg class="track" id="track" viewBox="0 0 1000 820" role="img" aria-labelledby="tname"></svg></div>
+   <figcaption class="panel">
+    <div id="station" aria-live="polite"></div>
+
+   </figcaption>
+  </figure>
  </div>
 </header>
 
-
-
+<main>
 <section id="erfahrung">
  <div class="w sec">
   <h2>Erfahrung</h2>
@@ -134,49 +185,115 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mute);fo
 </section>
 
 <section id="kontakt">
- <div class="w sec">
+ <div class="w sec contact">
   <h2>Kontakt</h2>
-  <div><p style="margin:0;max-width:60ch">Ich freue mich über Nachrichten zu Stellen in Software, Daten und KI, gerne im Motorsport- oder Automotive-Umfeld. Wohnort: Regensburg.</p>
-  <div class="contact">
-   <a href="mailto:d.trieu.zhao@gmail.com">d.trieu.zhao@gmail.com</a>
-   <a href="https://www.linkedin.com/in/david-trieu-5971b9286/">LinkedIn</a>
-   <a href="https://github.com/David-Trieu">GitHub</a>
-   <a href="lebenslauf.pdf">Lebenslauf (PDF)</a>
-  </div></div>
+  <div>
+   <p>Ich freue mich über Nachrichten zu Stellen in Software, Daten und KI, am liebsten im Motorsport oder in der Automobilindustrie. Ich wohne in Regensburg.</p>
+   <div class="btns">
+    <a class="btn p" href="mailto:d.trieu.zhao@gmail.com">d.trieu.zhao@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/david-trieu-5971b9286/">LinkedIn</a>
+    <a class="btn" href="https://github.com/David-Trieu">GitHub</a>
+    <a class="btn" href="lebenslauf.pdf">Lebenslauf (PDF)</a>
+   </div>
+  </div>
  </div>
 </section>
+</main>
 
 <footer><div class="w">© 2026 David Trieu</div></footer>
 
 <script>
 {
 const jobs=[
- {w:"seit 01/2026",t:"Audi Formula Racing GmbH",r:"IT-Abteilung · Daten und Plattformen · Neuburg an der Donau",l:["Treibt die KI-Einführung in mehreren Abteilungen voran und automatisiert Workflows in Windchill und SAP","Integriert und optimiert Palantir Foundry als Plattform für Datenanalysen im Rennbetrieb","Unterstützt die Mission Control während der Rennen","Leitet IT-Infrastrukturprojekte und koordiniert IT-Management-Projekte mit dem CIO","Schrieb hier die Bachelorarbeit: Data Mesh auf Palantir Foundry, mit Datendomänen wie Prüfstand, Telemetrie, CAD und FIA-Compliance"]},
- {w:"11/2024 – 12/2025",t:"Formula Student Dynamics Regensburg",r:"Aerodynamik-Team · OTH Regensburg",l:["Programmierung und Datenanalyse für die Aerodynamik-Entwicklung des Rennwagens","Mit dem Team bei Formula Student Czech, Formula Student Germany und FS ATA 2025"]},
- {w:"02/2024 – 06/2024",t:"BMW Group, Werk Regensburg",r:"Praktikant Softwareentwicklung · InnoLab4 (Montage)",l:["Neuentwicklung der APEX-Anwendung „Takt News“, die Qualitätsinfos, Videos und Unterweisungen ans Band bringt","Eigener Teil: Bandansicht (PL/SQL, JavaScript), mehrsprachige Oberfläche, Unterweisungsbestätigung per Mitarbeiterausweis","Erweiterung einer Schulungsbuchungs-App (u. a. E-Mail-Benachrichtigungen, Bugfixes)","Schulungsvortrag, der Mitarbeitenden der Montage die BMW-internen GenAI-Tools näherbringt","Arbeit im Scrum-Team mit Jira"]},
- {w:"09/2022 – 01/2024",t:"ASMPT AMICRA GmbH",r:"Werkstudent IT-Administration · Regensburg",l:["Programm zur Unterstützung der HR-Prozesse (VBA, PowerShell)","Pflege von Artikeldaten per SQL","Mitarbeit an der Cloud-Migration im Konzernprojekt „Cloud1st“","Endpoint-Management (Baramundi), Verschlüsselung (BitLocker, EgoSecure), IT der Produktionsanlagen"]},
- {w:"04/2022 – 2026",t:"OTH Regensburg",r:"B.Sc. Informatik · Abschluss, Gesamtnote 1,8",l:["Bachelorarbeit (1,3): Evaluierung der Data-Mesh-Architektur bei Audi Formula Racing auf Basis von Palantir Foundry","Ausgewählte Module: Datawarehouse 1,0 · Business Intelligence 1,0 · Rechnertechnik 1,0 · Operations Research 1,3 · Software Engineering 1,3"]},
- {w:"09/2013 – 07/2021",t:"Goethe-Gymnasium Regensburg",r:"Allgemeine Hochschulreife · Note 1,6",l:[]}
+ {id:"audi",w:"seit 01/2026",t:"Audi Formula Racing GmbH",r:"IT-Abteilung, Daten und Plattformen, Neuburg an der Donau",l:["Einführung von KI in mehreren Abteilungen und Automatisierung von Workflows in Palantir Foundry","Integration und Weiterentwicklung von Palantir Foundry als Plattform für Datenanalysen im Rennbetrieb","Unterstützung der Mission Control während der Rennen","Leitung von IT-Infrastrukturprojekten und Koordination von IT-Management-Projekten in Abstimmung mit dem CIO","Bachelorarbeit zu Data Mesh auf Palantir Foundry, mit Datendomänen wie Prüfstand, Telemetrie, CAD und FIA-Compliance"]},
+ {id:"fs",w:"11/2024 – 12/2025",t:"Formula Student Dynamics Regensburg",r:"Aerodynamik-Team, OTH Regensburg",l:["Programmierung und Datenanalyse für die Aerodynamik-Entwicklung des Rennwagens","Teilnahme mit dem Team an Formula Student Czech, Formula Student Germany und FS ATA 2025"]},
+ {id:"bmw",w:"02/2024 – 06/2024",t:"BMW Group, Werk Regensburg",r:"Praktikant Softwareentwicklung im InnoLab4 (Montage)",l:["Neuentwicklung der APEX-Anwendung „Takt News“, die Qualitätsinformationen, Videos und Unterweisungen direkt ans Band bringt","Eigener Schwerpunkt: Bandansicht (PL/SQL, JavaScript), mehrsprachige Oberfläche und Bestätigung von Unterweisungen per Mitarbeiterausweis","Erweiterung einer App zur Schulungsbuchung, unter anderem um E-Mail-Benachrichtigungen, sowie Fehlerbehebung","Schulungsvortrag für die Montage zu den BMW-internen GenAI-Tools","Agile Arbeit im Scrum-Team mit Jira"]},
+ {id:"asmpt",w:"09/2022 – 01/2024",t:"ASMPT AMICRA GmbH",r:"Werkstudent IT-Administration, Regensburg",l:["Entwicklung eines Programms zur Unterstützung von HR-Prozessen (VBA, PowerShell)","Pflege von Artikeldaten mit SQL","Mitarbeit an der Cloud-Migration im Konzernprojekt „Cloud1st“","Betreuung von Endpoint-Management (Baramundi), Verschlüsselung (BitLocker, EgoSecure) und der IT von Produktionsanlagen"]},
+ {id:"oth",w:"04/2022 – 2026",t:"OTH Regensburg",r:"B.Sc. Informatik, Gesamtnote 1,8",l:["Bachelorarbeit (1,3): Evaluierung der Data-Mesh-Architektur bei Audi Formula Racing auf Basis von Palantir Foundry","Ausgewählte Module: Datawarehouse 1,0, Business Intelligence 1,0, Rechnertechnik 1,0, Operations Research 1,3, Software Engineering 1,3"]},
+ {id:"abi",w:"09/2013 – 07/2021",t:"Goethe-Gymnasium Regensburg",r:"Allgemeine Hochschulreife, Note 1,6",l:[]}
 ];
 const projs=[
- {t:"KWH-Coin",m:"Energieinformatik · SoSe 2025 · Team aus 4",d:"Kryptowährung für Überschussstrom: Die Mining-Schwierigkeit folgt dem Strompreis (SMARD-API). Mein Anteil: Schwierigkeitsberechnung, Transaktionen, Merkle Root, Multithreading, Tests.",g:["Python","Flask","Kryptografie"],u:"https://github.com/David-Trieu/KWH-OTH-Project"},
- {t:"HowTo – Tutorial-Plattform",m:"Softwareentwicklung · WiSe 2024/25 · Team aus 4",d:"Plattform für Video-Tutorials mit OAuth2-Login, Zwei-Faktor-Authentifizierung, WebSocket-Chat und Bewertungen. Mein Anteil: Tutorials, Kategorien, Bewertungen, Verlauf, Meldefunktion, Admin-Audit, REST-API.",g:["Java","Spring Boot","Spring Security","Thymeleaf"],u:"https://github.com/David-Trieu/HowTo"},
- {t:"Formel-1-Datenanalyse",m:"Business Intelligence · WiSe 2024/25 · mit Fu-Khai Trieu · Note 1,0 · seitdem weiterentwickelt",d:"Fahrer, Konstrukteure, Strecken und Weltmeisterschaften seit 1950. Ursprünglich sechs Qlik-Sense-Dashboards inklusive schriftlicher Ausarbeitung, heute als Python-Pipeline mit Sternschema in DuckDB, Teamduellen, Analysen zum Wert der Startposition und einem Live-Dashboard, das sich nach jedem Rennwochenende aktualisiert.",g:["Python","DuckDB","SQL","Qlik Sense"],u:"https://github.com/David-Trieu/formel-1-analyse",l:"https://david-trieu.github.io/formel-1-analyse/"},
- {t:"Data Warehouse: Wirtschaft und Wahlverhalten",m:"Datawarehouse · SoSe 2025 · Einzelprojekt · Note 1,0 · seitdem weiterentwickelt",d:"Hängen DAX, MSCI World, Arbeitslosigkeit und Inflation mit den Wahlumfragen zusammen? Ursprünglich mit Exasol und Power BI, heute als Python-Pipeline mit Sternschema in DuckDB, Zeitversatz-Analyse, Vorhersagemodell und interaktivem Dashboard, das sich jede Woche selbst aktualisiert.",g:["Python","DuckDB","SQL","scikit-learn","Power BI"],u:"https://github.com/David-Trieu/wirtschaft-und-wahlen",l:"https://david-trieu.github.io/wirtschaft-und-wahlen/"},
- {t:"Points of Interest mit Karte",m:"Webentwicklung · SoSe 2023 · Einzelprojekt",d:"Full-Stack-App zum Sammeln von Orten auf einer interaktiven Karte, mit Login, Bildupload, REST-API mit Swagger-Doku und Statistiken.",g:["SvelteKit","TypeScript","hapi.js","MongoDB"],u:"https://github.com/David-Trieu/kasd-assignment-with-svelte"}
+ {t:"Formel-1-Datenanalyse",m:"Business Intelligence, WiSe 2024/25, mit Fu-Khai Trieu, Note 1,0, seitdem weiterentwickelt",d:"Fahrer, Konstrukteure, Strecken und Weltmeisterschaften seit 1950. Entstanden als sechs Qlik-Sense-Dashboards mit schriftlicher Ausarbeitung, heute eine Python-Pipeline mit Sternschema in DuckDB. Sie vergleicht Teamkollegen, untersucht den Wert der Startposition und speist ein Live-Dashboard, das sich nach jedem Rennwochenende aktualisiert.",g:"Python, DuckDB, SQL, Qlik Sense",u:"https://github.com/David-Trieu/formel-1-analyse",l:"https://david-trieu.github.io/formel-1-analyse/"},
+ {t:"Data Warehouse: Wirtschaft und Wahlverhalten",m:"Datawarehouse, SoSe 2025, Einzelprojekt, Note 1,0, seitdem weiterentwickelt",d:"Hängen DAX, MSCI World, Arbeitslosigkeit und Inflation mit Wahlumfragen zusammen? Entstanden mit Exasol und Power BI, heute eine Python-Pipeline mit Sternschema in DuckDB, Analyse mit Zeitversatz, Vorhersagemodell und interaktivem Dashboard, das sich wöchentlich selbst aktualisiert.",g:"Python, DuckDB, SQL, scikit-learn, Power BI",u:"https://github.com/David-Trieu/wirtschaft-und-wahlen",l:"https://david-trieu.github.io/wirtschaft-und-wahlen/"},
+ {t:"KWH-Coin",m:"Energieinformatik, SoSe 2025, Team aus 4",d:"Kryptowährung für überschüssigen Strom: Die Mining-Schwierigkeit richtet sich nach dem Strompreis (SMARD-API). Mein Anteil: Berechnung der Schwierigkeit, Transaktionen, Merkle Root, Multithreading und Tests.",g:"Python, Flask, Kryptografie",u:"https://github.com/David-Trieu/KWH-OTH-Project"},
+ {t:"HowTo, eine Tutorial-Plattform",m:"Softwareentwicklung, WiSe 2024/25, Team aus 4",d:"Plattform für Video-Tutorials mit OAuth2-Login, Zwei-Faktor-Authentifizierung, WebSocket-Chat und Bewertungen. Mein Anteil: Tutorials, Kategorien, Bewertungen, Verlauf, Meldefunktion, Admin-Audit und REST-API.",g:"Java, Spring Boot, Spring Security, Thymeleaf",u:"https://github.com/David-Trieu/HowTo"},
+ {t:"Points of Interest mit Karte",m:"Webentwicklung, SoSe 2023, Einzelprojekt",d:"Full-Stack-App, mit der man Orte auf einer interaktiven Karte sammelt, mit Login, Bildupload, Statistiken und einer REST-API samt Swagger-Dokumentation.",g:"SvelteKit, TypeScript, hapi.js, MongoDB",u:"https://github.com/David-Trieu/kasd-assignment-with-svelte"}
 ];
 const skills=[
- ["KI und Automatisierung","Claude und Claude Code, Prozessautomatisierung mit KI (Windchill, SAP), KI-gestützte Entwicklung und Prompting"],
- ["Daten und Plattformen","Palantir Foundry, Qlik Sense, Power BI, Oracle APEX, Exasol, Microsoft Power Platform · MariaDB, PostgreSQL, MySQL, MongoDB"],
- ["Programmierung","Python, SQL, PL/SQL, Java, JavaScript/TypeScript · außerdem C#, C, HTML/CSS, Svelte, hapi.js, MATLAB, VBA, PowerShell"],
+ ["KI und Automatisierung","Claude und Claude Code, Automatisierung von Workflows in Palantir Foundry, KI-gestützte Entwicklung und Prompting"],
+ ["Daten und Plattformen","Palantir Foundry, Qlik Sense, Power BI, Oracle APEX, Exasol, Microsoft Power Platform; Datenbanken: MariaDB, PostgreSQL, MySQL, MongoDB"],
+ ["Programmierung","Python, SQL, PL/SQL, Java, JavaScript/TypeScript; außerdem C#, C, HTML/CSS, Svelte, hapi.js, MATLAB, VBA, PowerShell"],
  ["Methoden","Scrum, Jira, Git"],
  ["IT-Infrastruktur","Endpoint-Management (Baramundi), Verschlüsselung (BitLocker, EgoSecure), Cloud-Migration"],
  ["Sprachen","Deutsch und Mandarin-Chinesisch (Muttersprachen), Englisch (B2+/C1), Latein (Latinum), Dolmetsch- und Übersetzungserfahrung"],
- ["Zertifikate","Exasol Certified Associate (02/2026) · Hochvolt-Qualifikation Level S und 1E (DGUV 209-093, 02/2025) · Führerschein Klasse B"]
+ ["Zertifikate","Exasol Certified Associate (02/2026), Hochvolt-Qualifikation Level S und 1E (DGUV 209-093, 02/2025), Führerschein Klasse B"]
 ];
-document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div class="when">${j.w}</div><div><h3>${j.t}<small>${j.r}</small></h3>${j.l.length?`<ul>${j.l.map(x=>`<li>${x}</li>`).join('')}</ul>`:""}</div></div>`).join('');
-document.getElementById('projs').innerHTML=projs.map(p=>`<article class="proj"><div><h3>${p.t}</h3><div class="meta">${p.m.split(' · ').join(', ')}</div></div><div><p>${p.d}</p><div class="tags">${p.g.map(x=>`<span>${x}</span>`).join('')}</div><div class="links">${p.l?`<a href="${p.l}">Live-Dashboard öffnen</a>`:''}${p.u?`<a href="${p.u}">Code auf GitHub</a>`:''}</div></div></article>`).join('');
-document.getElementById('skills').innerHTML=skills.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('');
+const $=id=>document.getElementById(id);
+$('jobs').innerHTML=jobs.map(j=>`<div class="job" id="${j.id}"><div class="when">${j.w}</div><div><h3>${j.t}<span class="sub">${j.r}</span></h3>${j.l.length?`<ul>${j.l.map(x=>`<li>${x}</li>`).join('')}</ul>`:""}</div></div>`).join('');
+$('projs').innerHTML=projs.map(p=>`<article class="proj"><div><h3>${p.t}</h3><span class="sub">${p.m}</span></div><div><p>${p.d}</p><div class="stack">${p.g}</div><div class="links">${p.l?`<a class="live" href="${p.l}">Live-Dashboard öffnen</a>`:''}<a href="${p.u}">Code auf GitHub</a></div></div></article>`).join('');
+$('skills').innerHTML=skills.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('');
+
+/* Runde: ein Auto fährt ununterbrochen; jede Station ist eine Kurve, nach jeder Runde kommt die nächste Strecke.
+   Streckenverläufe: bacinger/f1-circuits (MIT), auf Kurven verteilt */
+const TRACKS=[{"n":"Shanghai International Circuit","p":[[318,679],[311,681],[304,682],[298,684],[291,686],[284,687],[277,689],[270,691],[264,693],[257,694],[250,695],[243,695],[236,695],[229,692],[223,690],[216,687],[210,683],[205,679],[199,675],[195,669],[192,663],[189,657],[186,650],[185,643],[185,636],[185,629],[187,623],[188,616],[191,609],[195,604],[200,599],[207,596],[213,593],[220,593],[227,593],[234,595],[240,598],[244,604],[246,610],[245,617],[243,624],[241,631],[239,637],[238,644],[241,651],[245,656],[252,659],[258,661],[265,660],[271,657],[276,652],[280,646],[283,640],[285,633],[287,627],[288,620],[288,613],[287,606],[285,599],[282,593],[278,587],[274,581],[270,576],[265,571],[261,566],[256,560],[251,555],[246,550],[242,545],[237,540],[232,535],[228,529],[224,524],[219,518],[215,512],[211,507],[206,502],[202,497],[197,491],[192,486],[187,481],[183,476],[178,471],[173,465],[169,460],[164,455],[161,449],[157,443],[155,436],[152,430],[150,423],[148,416],[146,410],[143,403],[141,396],[139,390],[137,383],[134,377],[132,370],[130,363],[128,357],[125,350],[123,344],[120,337],[118,330],[116,324],[114,317],[112,310],[114,304],[120,300],[127,301],[134,302],[139,306],[145,310],[151,314],[156,319],[160,324],[165,329],[170,334],[175,339],[179,345],[183,351],[187,356],[191,362],[194,369],[198,375],[201,381],[205,387],[208,393],[212,399],[215,405],[219,411],[222,417],[226,423],[229,429],[232,435],[236,441],[240,447],[243,453],[247,459],[252,464],[257,470],[262,474],[267,479],[273,482],[280,485],[286,487],[293,489],[300,491],[307,491],[314,491],[321,490],[327,489],[334,487],[341,485],[347,481],[353,478],[358,474],[364,469],[369,464],[374,459],[378,454],[381,447],[384,441],[387,435],[390,428],[393,422],[396,416],[399,409],[402,403],[405,397],[409,391],[413,386],[418,381],[424,377],[431,374],[437,371],[444,370],[451,369],[458,370],[465,371],[471,373],[477,377],[483,381],[488,386],[493,391],[496,397],[499,403],[502,410],[505,416],[509,422],[512,428],[515,435],[518,441],[523,446],[528,450],[535,451],[542,449],[548,446],[552,440],[556,435],[561,429],[565,423],[569,418],[573,412],[577,406],[577,399],[575,393],[571,387],[568,381],[564,374],[561,368],[557,362],[554,356],[550,350],[547,344],[543,338],[539,332],[536,326],[532,320],[529,314],[525,308],[522,302],[518,296],[515,290],[511,284],[507,278],[504,272],[500,266],[496,260],[493,254],[489,248],[485,242],[482,236],[478,230],[474,224],[471,219],[467,213],[463,207],[460,201],[456,195],[452,189],[449,183],[445,177],[442,171],[438,165],[434,159],[431,153],[427,147],[421,143],[415,144],[409,149],[404,154],[400,159],[396,165],[390,169],[383,171],[376,171],[371,167],[365,163],[361,157],[356,152],[353,146],[350,139],[349,133],[348,126],[348,119],[349,112],[351,105],[353,98],[356,92],[361,87],[366,82],[371,78],[378,75],[384,73],[391,72],[398,71],[405,70],[412,70],[419,72],[426,73],[432,75],[439,78],[445,81],[451,85],[456,89],[461,94],[466,99],[470,105],[474,111],[478,116],[482,122],[486,128],[490,134],[494,140],[497,146],[501,152],[505,157],[509,163],[513,169],[517,175],[520,181],[524,187],[528,193],[532,198],[536,204],[539,210],[543,216],[547,222],[551,228],[555,234],[559,239],[562,245],[566,251],[570,257],[574,263],[578,269],[582,275],[585,280],[589,286],[593,292],[597,298],[601,304],[605,310],[608,316],[612,321],[616,327],[620,333],[624,339],[628,345],[631,351],[635,356],[639,362],[643,368],[647,374],[651,380],[655,386],[659,391],[662,397],[666,403],[670,409],[674,415],[678,421],[682,426],[686,432],[689,438],[693,444],[697,450],[701,456],[705,462],[709,467],[713,473],[716,479],[720,485],[724,491],[728,497],[732,502],[736,508],[740,514],[743,520],[747,526],[751,532],[755,538],[758,544],[762,549],[766,555],[770,561],[773,567],[777,573],[781,579],[785,585],[789,590],[793,596],[797,602],[801,608],[804,614],[808,620],[812,625],[816,631],[820,637],[824,643],[828,649],[832,654],[836,660],[840,666],[844,672],[848,678],[851,683],[855,689],[859,695],[863,701],[867,706],[871,712],[875,718],[879,724],[883,730],[886,736],[888,742],[885,748],[878,750],[872,748],[865,745],[859,742],[854,737],[848,733],[842,729],[838,724],[834,718],[830,713],[825,707],[821,701],[817,696],[813,690],[809,684],[805,679],[801,673],[796,667],[792,662],[788,656],[784,650],[780,645],[776,639],[772,634],[768,628],[763,622],[759,617],[755,611],[751,605],[747,600],[743,594],[739,588],[733,584],[726,583],[720,584],[713,585],[706,587],[699,589],[692,590],[686,592],[679,593],[672,595],[665,597],[658,598],[652,600],[645,601],[638,603],[631,605],[624,606],[617,608],[611,609],[604,611],[597,613],[590,614],[583,616],[577,618],[570,619],[563,621],[556,622],[549,624],[543,626],[536,627],[529,629],[522,630],[515,632],[509,634],[502,635],[495,637],[488,639],[481,640],[475,642],[468,643],[461,645],[454,647],[447,648],[440,650],[434,651],[427,653],[420,655],[413,656],[406,658],[400,660],[393,661],[386,663],[379,664],[372,666],[366,668],[359,669],[352,671],[345,672],[338,674],[332,676],[325,677]],"s":[25,108,150,197,269,399],"k":"Shanghai","m":5451},{"n":"Autodromo Nazionale Monza","p":[[316,502],[316,495],[317,488],[318,481],[318,474],[319,467],[319,460],[320,453],[321,446],[321,439],[322,432],[322,425],[323,418],[324,411],[324,404],[325,397],[325,390],[326,383],[327,376],[327,369],[328,362],[328,355],[329,348],[330,341],[330,334],[331,327],[332,320],[332,313],[335,307],[342,308],[346,303],[345,297],[343,290],[342,283],[340,276],[338,269],[337,262],[337,255],[337,249],[338,242],[338,235],[339,228],[339,221],[340,214],[340,207],[342,200],[343,193],[346,186],[348,180],[351,174],[355,168],[359,162],[364,157],[369,152],[374,147],[379,143],[385,139],[391,135],[398,132],[404,129],[410,127],[417,125],[424,123],[431,122],[438,121],[445,120],[452,120],[459,119],[466,118],[473,118],[480,117],[487,117],[494,116],[501,115],[508,115],[515,115],[522,114],[529,114],[536,113],[543,113],[550,112],[556,112],[563,111],[567,105],[570,99],[576,97],[583,96],[590,94],[597,92],[603,90],[610,88],[617,85],[623,83],[630,81],[636,79],[643,77],[650,74],[656,72],[663,70],[670,70],[677,72],[682,76],[687,82],[689,88],[690,95],[691,102],[692,109],[692,116],[693,123],[694,130],[694,137],[695,144],[696,151],[696,158],[697,165],[696,172],[691,176],[685,180],[678,183],[672,186],[666,190],[660,193],[654,196],[648,200],[641,203],[635,207],[629,210],[623,214],[617,217],[611,220],[605,224],[599,227],[593,231],[587,235],[581,239],[576,243],[571,248],[565,253],[560,257],[555,262],[549,266],[544,271],[539,275],[533,280],[528,285],[523,289],[518,294],[513,299],[507,303],[502,308],[497,313],[492,317],[486,322],[481,327],[476,331],[471,336],[465,340],[460,345],[455,350],[450,354],[444,359],[439,364],[434,368],[430,374],[429,381],[430,388],[431,395],[429,401],[426,408],[422,414],[417,418],[412,423],[409,429],[407,436],[407,443],[406,450],[405,457],[404,464],[403,471],[402,478],[402,484],[401,491],[400,498],[399,505],[399,512],[398,519],[397,526],[397,533],[396,540],[395,547],[394,554],[394,561],[393,568],[392,575],[391,582],[391,589],[390,596],[389,603],[389,610],[388,617],[387,624],[386,631],[386,638],[385,645],[384,652],[384,659],[383,666],[382,673],[381,680],[381,687],[380,693],[379,700],[379,707],[378,714],[377,721],[376,728],[374,735],[371,741],[365,745],[359,748],[352,750],[345,749],[339,747],[332,744],[327,740],[322,735],[317,730],[314,724],[311,717],[308,711],[306,704],[305,697],[304,690],[304,683],[304,676],[304,669],[304,662],[303,655],[303,648],[303,641],[303,634],[303,627],[303,620],[304,613],[305,606],[305,599],[306,592],[307,585],[307,578],[308,571],[309,565],[309,558],[310,551],[311,544],[312,537],[312,530],[313,523],[314,516],[315,509]],"s":[30,57,100,133,173,219],"k":"Monza","m":5793},{"n":"Circuit de Spa-Francorchamps","p":[[417,142],[413,136],[410,130],[406,124],[403,118],[399,112],[396,106],[392,100],[389,94],[386,87],[382,81],[379,75],[383,70],[390,72],[396,75],[402,78],[409,81],[415,84],[421,87],[427,90],[434,94],[440,97],[445,101],[451,105],[457,109],[462,114],[468,118],[473,123],[478,128],[482,133],[487,138],[491,144],[496,149],[500,154],[505,160],[509,165],[514,171],[518,176],[523,181],[527,187],[532,192],[536,197],[541,203],[546,207],[552,211],[558,215],[564,219],[569,223],[573,229],[576,236],[578,242],[579,249],[580,256],[581,263],[584,269],[587,275],[591,281],[594,287],[598,293],[602,299],[606,305],[609,311],[613,317],[617,323],[620,329],[624,335],[628,341],[632,347],[635,353],[638,359],[640,366],[642,372],[644,379],[646,386],[648,393],[650,399],[652,406],[654,413],[656,420],[658,426],[660,433],[662,440],[663,446],[665,453],[667,460],[669,467],[671,473],[673,480],[675,487],[677,494],[679,500],[681,507],[683,514],[685,520],[687,527],[689,534],[691,541],[693,547],[695,554],[697,561],[698,567],[700,574],[702,581],[704,588],[706,594],[708,601],[710,608],[709,615],[706,621],[700,625],[694,629],[691,635],[690,642],[692,649],[693,656],[695,662],[696,669],[697,676],[697,683],[693,689],[688,694],[682,698],[676,702],[670,705],[665,709],[659,713],[653,717],[647,721],[642,725],[636,729],[630,733],[624,737],[619,741],[613,745],[607,749],[600,750],[593,748],[588,743],[586,737],[586,730],[589,724],[594,719],[600,715],[606,712],[611,708],[617,704],[623,701],[629,697],[633,691],[634,684],[633,677],[631,671],[629,664],[626,658],[624,651],[622,644],[620,638],[618,631],[616,624],[615,617],[613,610],[612,604],[611,597],[609,590],[608,583],[607,576],[606,569],[604,562],[603,555],[602,549],[601,542],[600,535],[597,528],[593,523],[588,518],[582,514],[575,512],[569,511],[562,510],[555,510],[548,510],[541,511],[534,513],[528,516],[522,520],[517,524],[512,530],[509,536],[505,542],[503,548],[500,555],[498,561],[495,568],[492,574],[490,581],[487,587],[485,594],[482,600],[479,607],[477,613],[474,620],[471,626],[469,633],[466,639],[461,644],[455,648],[449,650],[442,650],[435,649],[429,645],[423,642],[416,639],[409,639],[403,640],[397,644],[392,649],[388,655],[384,660],[380,666],[377,672],[373,678],[369,684],[365,690],[361,696],[358,702],[353,707],[347,710],[340,710],[334,707],[328,703],[322,699],[317,695],[311,691],[305,686],[300,682],[296,676],[292,670],[291,664],[290,657],[291,650],[294,643],[296,637],[299,630],[301,623],[305,617],[308,611],[312,606],[316,600],[321,595],[325,589],[330,584],[335,579],[340,574],[345,570],[350,565],[356,560],[361,556],[367,553],[373,549],[379,546],[386,543],[392,539],[398,536],[404,533],[411,530],[417,526],[423,523],[429,520],[435,516],[440,511],[445,507],[450,502],[454,496],[459,490],[462,484],[465,478],[468,472],[471,465],[474,459],[477,453],[480,446],[483,440],[485,433],[487,427],[488,420],[489,413],[487,406],[485,399],[482,393],[480,386],[477,380],[475,373],[472,367],[470,360],[467,354],[465,347],[463,341],[460,334],[458,327],[457,320],[456,314],[455,307],[454,300],[453,293],[452,286],[452,279],[452,272],[451,265],[451,258],[450,251],[450,244],[456,241],[463,242],[469,239],[469,233],[466,227],[462,221],[459,215],[455,209],[451,203],[448,197],[445,191],[441,185],[438,179],[434,173],[431,166],[427,160],[424,154],[420,148]],"s":[13,104,137,174,226,307],"k":"Spa","m":7004},{"n":"Suzuka International Racing Course","p":[[804,426],[809,431],[813,436],[818,442],[822,447],[827,453],[831,458],[836,463],[840,469],[845,474],[849,479],[854,485],[858,490],[862,496],[867,501],[871,507],[876,512],[880,517],[885,523],[889,528],[893,534],[898,539],[902,545],[907,550],[911,555],[916,561],[920,566],[924,572],[927,578],[929,585],[930,592],[930,599],[928,606],[926,612],[924,619],[921,626],[918,631],[912,636],[906,638],[899,639],[892,639],[886,636],[880,631],[876,626],[873,620],[869,614],[865,608],[861,602],[857,596],[853,591],[850,585],[846,579],[842,573],[838,567],[834,562],[828,558],[821,556],[814,555],[807,555],[800,555],[793,554],[787,552],[781,548],[776,543],[773,537],[771,531],[769,524],[767,517],[765,510],[763,504],[761,497],[757,491],[752,486],[747,482],[740,479],[734,477],[727,477],[720,477],[713,477],[706,476],[699,475],[692,472],[687,468],[682,463],[678,457],[676,450],[674,443],[674,436],[676,430],[678,423],[680,416],[683,410],[685,403],[687,397],[688,390],[688,383],[685,376],[682,370],[677,365],[672,361],[666,358],[659,354],[653,351],[647,348],[640,346],[634,344],[627,343],[620,342],[613,342],[606,342],[599,342],[592,344],[586,347],[579,349],[573,352],[567,356],[561,360],[556,364],[550,369],[546,374],[541,379],[536,385],[532,390],[528,395],[523,401],[519,406],[514,412],[510,417],[505,422],[501,428],[495,430],[488,431],[481,432],[474,432],[467,433],[460,434],[453,434],[446,435],[439,436],[432,436],[426,432],[424,425],[423,418],[421,412],[420,405],[418,398],[416,391],[415,384],[414,378],[412,371],[411,364],[410,357],[409,350],[408,343],[406,336],[405,329],[404,322],[403,315],[402,309],[401,302],[401,295],[402,288],[404,281],[407,275],[410,268],[412,262],[415,255],[418,249],[418,242],[412,238],[406,238],[401,242],[397,248],[393,254],[390,260],[386,266],[383,272],[379,278],[375,284],[371,290],[368,296],[363,301],[358,306],[353,311],[347,315],[341,319],[335,322],[328,324],[321,325],[315,326],[308,327],[301,327],[294,327],[287,327],[280,326],[273,325],[266,323],[259,321],[252,319],[246,317],[239,315],[233,312],[226,309],[220,306],[214,303],[208,299],[203,295],[197,290],[192,285],[187,280],[183,275],[179,269],[175,264],[171,257],[168,251],[166,245],[163,238],[161,231],[158,225],[156,218],[153,212],[150,206],[147,199],[144,193],[140,188],[134,184],[127,182],[120,180],[113,181],[107,181],[100,183],[93,184],[86,187],[80,190],[75,195],[72,201],[70,208],[70,215],[72,221],[75,228],[79,233],[84,238],[89,243],[94,248],[100,252],[105,257],[110,261],[116,266],[121,270],[127,274],[133,278],[138,282],[144,286],[150,290],[156,294],[162,297],[168,301],[174,304],[181,307],[187,310],[193,313],[199,316],[206,319],[212,322],[219,324],[225,327],[232,329],[239,331],[245,334],[252,336],[258,338],[265,341],[271,343],[278,346],[284,349],[291,351],[298,353],[304,356],[311,358],[317,360],[324,362],[331,365],[337,367],[344,369],[351,371],[357,373],[364,375],[371,377],[377,380],[384,382],[391,384],[397,387],[404,389],[410,392],[417,394],[423,397],[430,399],[437,400],[444,400],[451,399],[457,397],[464,395],[470,392],[477,389],[483,386],[489,383],[495,379],[501,376],[507,371],[512,367],[517,362],[522,357],[528,353],[533,348],[538,343],[543,338],[548,334],[553,329],[558,324],[563,319],[569,315],[574,310],[580,306],[586,302],[592,301],[598,306],[603,310],[609,313],[615,311],[621,307],[626,302],[632,298],[638,295],[645,293],[652,292],[659,292],[666,293],[673,294],[679,296],[686,299],[692,302],[698,305],[704,309],[710,314],[715,318],[720,323],[724,328],[729,334],[733,339],[738,344],[742,350],[747,355],[751,361],[756,366],[760,371],[765,377],[769,382],[773,388],[778,393],[782,399],[787,404],[791,409],[796,415],[800,420]],"s":[39,83,129,169,236,322],"k":"Suzuka","m":5807},{"n":"Silverstone Circuit","p":[[539,76],[546,76],[553,75],[560,75],[567,74],[574,73],[580,73],[587,72],[594,72],[601,71],[608,70],[615,70],[622,71],[629,72],[636,74],[642,78],[646,83],[651,89],[654,95],[656,101],[658,108],[660,115],[662,122],[664,128],[665,135],[667,142],[669,149],[671,155],[672,162],[673,169],[674,176],[674,183],[675,190],[676,197],[676,204],[676,211],[677,218],[677,225],[677,232],[678,239],[678,246],[678,253],[678,260],[679,267],[679,274],[682,281],[684,287],[688,293],[691,299],[694,306],[697,312],[696,319],[695,326],[693,332],[690,339],[688,346],[685,352],[683,359],[682,366],[682,373],[683,379],[685,386],[689,392],[693,398],[697,403],[701,409],[703,416],[703,423],[702,430],[700,436],[695,441],[690,446],[684,450],[678,453],[672,457],[666,460],[660,464],[655,469],[651,475],[648,481],[644,487],[641,493],[637,499],[634,505],[631,511],[628,518],[624,524],[621,530],[618,536],[614,542],[611,548],[608,555],[604,561],[601,567],[598,573],[594,579],[591,585],[588,591],[584,598],[581,604],[577,610],[574,616],[571,622],[567,628],[564,635],[561,641],[557,647],[554,653],[551,659],[547,665],[544,671],[541,678],[537,684],[533,689],[530,695],[526,701],[522,707],[518,713],[514,719],[511,725],[507,731],[502,736],[498,741],[492,745],[486,748],[479,750],[472,749],[465,748],[458,746],[453,742],[448,737],[444,731],[441,725],[438,719],[435,712],[432,706],[428,700],[424,694],[420,689],[416,683],[412,678],[407,672],[402,667],[397,662],[393,657],[388,652],[383,647],[379,641],[374,636],[370,631],[365,625],[361,620],[355,616],[349,618],[343,623],[338,628],[332,630],[325,629],[320,624],[315,619],[311,614],[307,608],[304,602],[301,595],[299,588],[297,582],[297,575],[299,568],[303,562],[306,557],[311,551],[315,545],[319,540],[324,534],[328,529],[332,523],[336,518],[341,512],[345,507],[349,501],[353,495],[358,490],[362,484],[366,479],[370,473],[375,468],[379,462],[383,457],[387,451],[392,445],[396,440],[400,434],[405,429],[409,423],[413,418],[418,412],[423,409],[430,406],[437,405],[444,405],[451,406],[458,407],[465,408],[471,409],[478,410],[485,411],[492,411],[499,411],[506,410],[513,408],[519,406],[526,402],[531,398],[537,394],[542,389],[547,385],[553,381],[558,376],[564,372],[569,368],[575,363],[580,359],[586,355],[593,353],[599,355],[603,360],[605,367],[607,374],[609,381],[611,387],[613,394],[617,400],[623,402],[630,399],[634,393],[636,387],[639,380],[641,374],[643,367],[645,360],[646,353],[646,346],[646,339],[645,332],[642,326],[637,321],[632,317],[627,312],[621,307],[616,303],[611,298],[606,293],[601,288],[595,284],[590,279],[585,274],[580,270],[575,265],[570,260],[564,255],[559,251],[554,246],[549,241],[544,237],[539,232],[533,227],[528,222],[523,218],[518,213],[513,208],[508,203],[502,199],[497,194],[492,189],[487,185],[482,180],[477,175],[471,170],[466,166],[461,161],[456,156],[450,153],[444,150],[437,149],[430,149],[423,151],[417,154],[414,160],[412,167],[411,174],[410,181],[409,188],[408,195],[406,201],[401,206],[394,209],[387,209],[380,208],[375,204],[370,198],[368,192],[368,185],[370,178],[372,172],[376,166],[379,159],[382,153],[385,147],[388,141],[391,134],[394,128],[398,122],[403,117],[407,112],[412,107],[418,102],[423,98],[429,94],[435,91],[442,88],[448,86],[455,85],[462,84],[469,83],[476,82],[483,82],[490,81],[497,80],[504,80],[511,79],[518,78],[525,78],[532,77]],"s":[15,124,158,196,232,297],"k":"Silverstone","m":5891},{"n":"Hockenheimring","p":[[140,538],[137,532],[134,526],[131,519],[128,513],[125,507],[122,500],[119,494],[115,488],[112,482],[109,475],[106,469],[103,463],[100,457],[96,451],[93,444],[90,438],[86,432],[83,426],[80,420],[77,414],[73,407],[70,401],[71,394],[74,388],[77,381],[79,375],[82,369],[85,362],[88,356],[91,349],[94,343],[97,337],[100,331],[104,325],[108,319],[112,313],[116,308],[120,302],[125,297],[129,291],[134,286],[139,281],[144,276],[148,271],[153,266],[158,261],[163,256],[168,251],[173,246],[178,241],[183,236],[187,231],[192,226],[197,221],[202,216],[207,210],[211,205],[216,200],[221,195],[226,190],[231,185],[236,180],[240,175],[245,170],[250,165],[255,160],[260,155],[265,150],[269,145],[275,141],[282,140],[288,144],[293,149],[296,155],[299,161],[301,168],[301,175],[302,182],[301,189],[302,196],[304,203],[307,209],[311,215],[315,220],[321,224],[327,228],[333,231],[339,235],[345,239],[351,242],[357,245],[363,249],[369,252],[375,256],[382,259],[388,262],[394,265],[400,268],[407,271],[413,274],[419,277],[426,280],[432,283],[439,285],[445,288],[452,290],[458,293],[465,295],[472,297],[478,299],[485,301],[492,302],[499,304],[506,306],[512,307],[519,308],[526,310],[533,311],[540,312],[547,313],[554,314],[561,315],[568,315],[575,316],[582,317],[589,317],[596,317],[603,317],[610,316],[617,316],[624,316],[631,315],[638,314],[644,314],[651,313],[658,311],[665,310],[672,309],[679,307],[686,305],[692,303],[699,302],[706,299],[712,297],[719,295],[726,293],[732,290],[739,288],[745,286],[752,284],[759,281],[765,279],[772,276],[778,274],[785,271],[791,269],[798,266],[804,264],[811,261],[818,259],[824,256],[831,254],[837,251],[844,249],[850,247],[857,244],[863,242],[870,239],[876,237],[883,234],[889,232],[896,229],[903,227],[909,224],[916,222],[922,221],[928,224],[930,230],[926,236],[920,240],[914,244],[908,248],[902,251],[897,255],[891,259],[885,263],[879,267],[873,271],[867,275],[862,278],[856,282],[850,286],[844,290],[838,294],[832,298],[826,301],[821,305],[815,309],[809,313],[803,317],[797,321],[791,325],[786,328],[780,332],[774,336],[768,340],[762,344],[756,348],[751,352],[745,355],[739,359],[733,363],[727,367],[721,369],[714,370],[707,370],[700,369],[693,368],[686,368],[679,367],[672,366],[665,365],[658,364],[651,363],[644,362],[637,361],[630,361],[623,360],[616,359],[609,358],[603,357],[596,356],[589,355],[582,355],[575,354],[568,353],[561,352],[555,354],[551,360],[550,366],[549,373],[549,380],[550,387],[550,394],[553,401],[555,408],[558,414],[562,420],[566,425],[570,431],[573,437],[574,444],[574,451],[572,458],[569,464],[565,470],[561,475],[556,480],[550,484],[545,489],[539,493],[533,497],[527,501],[521,504],[516,508],[510,512],[504,516],[498,520],[492,524],[487,528],[481,532],[475,536],[469,539],[463,543],[457,547],[451,551],[446,555],[440,559],[434,562],[428,566],[422,570],[416,574],[410,578],[405,581],[399,585],[393,589],[387,593],[381,596],[374,598],[367,599],[360,598],[353,597],[347,595],[340,592],[335,588],[329,584],[325,578],[320,573],[316,568],[311,562],[307,557],[302,552],[298,546],[293,541],[289,536],[284,530],[280,525],[275,520],[270,514],[266,509],[261,504],[257,498],[252,493],[248,488],[243,482],[238,478],[232,474],[225,473],[218,474],[212,477],[207,482],[203,488],[201,494],[201,501],[202,508],[204,515],[206,521],[209,528],[211,535],[213,541],[215,548],[219,554],[223,560],[228,564],[235,567],[241,570],[248,572],[254,575],[260,579],[265,584],[269,589],[273,595],[277,601],[281,606],[285,612],[289,618],[292,624],[293,631],[292,638],[289,644],[284,649],[279,654],[273,658],[268,662],[262,666],[256,670],[251,674],[244,677],[238,680],[231,680],[224,679],[217,677],[212,674],[206,669],[202,663],[198,658],[194,652],[191,646],[188,639],[185,633],[182,627],[179,620],[176,614],[173,608],[170,601],[167,595],[164,589],[161,582],[158,576],[155,570],[152,563],[149,557],[146,551],[143,544]],"s":[22,71,177,238,320,361],"k":"Hockenheim","m":4574}];
+const stations=[
+ {n:"Goethe-Gymnasium",r:"Allgemeine Hochschulreife, Note 1,6",w:"09/2013 – 07/2021",id:"abi"},
+ {n:"OTH Regensburg",r:"B.Sc. Informatik, Gesamtnote 1,8, Bachelorarbeit 1,3",w:"04/2022 – 2026",id:"oth"},
+ {n:"ASMPT AMICRA",r:"Werkstudent IT-Administration",w:"09/2022 – 01/2024",id:"asmpt"},
+ {n:"BMW Group",r:"Praktikum Softwareentwicklung",w:"02/2024 – 06/2024",id:"bmw"},
+ {n:"Formula Student",r:"Aerodynamik-Team, Dynamics Regensburg",w:"11/2024 – 12/2025",id:"fs"},
+ {n:"Audi Formula Racing",r:"IT-Abteilung, Daten und Plattformen",w:"seit 01/2026",id:"audi"}
+];
+const svg=$('track'),CAR=`<g class="car" id="car"><g class="tyre"><rect x="-18" y="-10.5" width="9" height="4.5" rx="1.6"/><rect x="-18" y="6" width="9" height="4.5" rx="1.6"/><rect x="8" y="-10" width="7.5" height="4" rx="1.5"/><rect x="8" y="6" width="7.5" height="4" rx="1.5"/></g><path class="susp" d="M-13 -6 L-11 -3 M-13 6 L-11 3 M11.5 -6 L8 -1.8 M11.5 6 L8 1.8"/><rect class="wing" x="-23" y="-8" width="4.5" height="16" rx="1"/><path class="body" d="M-19 -2.6 L-11 -5.4 L-1 -5.6 L4 -2.4 L19 -1.2 Q21.5 0 19 1.2 L4 2.4 L-1 5.6 L-11 5.4 L-19 2.6 Z"/><rect class="wing" x="18" y="-9.5" width="3.5" height="19" rx="1"/><ellipse class="cock" cx="-2" cy="0" rx="4" ry="1.9"/><path class="halo" d="M-5 -2.4 Q2 0 -5 2.4"/></g></g>`;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let placed=[],T=0,tp,L,car,sl=[],cur=-1,run=!reduce,pos=0,last=0,hold=0,vs=[],mpu=1,scale=1,lapT=0;
+function load(i){
+ T=i;const t=TRACKS[i],pts=t.p,m=pts.length;
+  const d='M'+pts.join(' L')+'Z',s0=pts[0],s1=pts[2],ang=Math.atan2(s1[1]-s0[1],s1[0]-s0[0])*180/Math.PI;
+ svg.innerHTML=`<path class="tarmac" d="${d}"/><path class="edge" d="${d}"/><path id="tp" d="${d}" fill="none" stroke="none"/><path class="trail" id="trail" d="${d}"/>
+<g class="start" transform="translate(${s0[0]} ${s0[1]}) rotate(${ang})"><line x1="0" y1="-20" x2="0" y2="20"/></g>
+${(()=>{placed=[];return ''})()}${t.s.map((j,k)=>{const [x,y]=pts[j],tw=stations[k].n.length*12.5;let best=null,bs=-1;
+ for(let q=0;q<16;q++){const a=q*Math.PI/8,dx=Math.cos(a),dy=Math.sin(a),an=dx>.3?'start':dx<-.3?'end':'middle';
+  const lx=x+dx*30,ly=y+dy*30+(an==='middle'?(dy>0?14:-2):7),x0=an==='start'?lx:an==='end'?lx-tw:lx-tw/2;
+  if(x0<8||x0+tw>992||ly<22||ly>812)continue;
+  let mn=1e9;for(let o=0;o<=4;o++){const px=x0+tw*o/4,py=ly-7;for(const p of pts.concat(placed)){const d=(p[0]-px)**2+(p[1]-py)**2;if(d<mn)mn=d}}
+  if(mn>bs){bs=mn;best={lx,ly,an}}}
+ const {lx,ly,an}=best||{lx:x+20,ly:y-20,an:'start'};{const x0=an==='start'?lx:an==='end'?lx-tw:lx-tw/2;for(let o=0;o<=8;o++)placed.push([x0+tw*o/8,ly-7])}
+ return `<a href="#${stations[k].id}" class="st" id="st${k}" aria-label="${stations[k].n}"><circle cx="${x}" cy="${y}" r="13"/><text class="n" x="${lx.toFixed(0)}" y="${ly.toFixed(0)}" text-anchor="${an}">${stations[k].n}</text></a>`}).join('')}
+${CAR}<g class="tag" id="tag" aria-hidden="true"><rect x="-68" y="-21" width="136" height="42" rx="21"/><text><tspan id="kmh">0</tspan><tspan class="u" dx="5">km/h</tspan></text></g>`;
+ tp=$('tp');L=tp.getTotalLength();car=$('car');svg.style.setProperty('--L',L);hold=performance.now()+1000;
+ sl=t.s.map(j=>{const [x,y]=pts[j];let best=0,bd=1e9;for(let l=0;l<L;l+=3){const q=tp.getPointAtLength(l),dd=(q.x-x)**2+(q.y-y)**2;if(dd<bd){bd=dd;best=l}}return best});
+ $('tname').textContent=t.n;
+ svg.classList.remove('in');void svg.offsetWidth;svg.classList.add('in');
+ /* Fahrphysik: Kurvenradius begrenzt das Tempo, dazu Beschleunigen und Bremsen */
+ const ds=4,n=Math.floor(L/ds),q=[];for(let k=0;k<n;k++)q.push(tp.getPointAtLength(k*ds));
+ mpu=t.m/L;vs=new Array(n);
+ for(let k=0;k<n;k++){const A=q[(k-4+n)%n],B=q[k],C=q[(k+4)%n],ab=Math.hypot(B.x-A.x,B.y-A.y),bc=Math.hypot(C.x-B.x,C.y-B.y),ca=Math.hypot(A.x-C.x,A.y-C.y),cr=Math.abs((B.x-A.x)*(C.y-A.y)-(B.y-A.y)*(C.x-A.x));
+  const r=cr<1e-6?1e9:ab*bc*ca/(2*cr)*mpu;vs[k]=Math.min(92,Math.sqrt(38*r))}
+ const dm=ds*mpu;for(let w=0;w<2;w++){for(let k=0;k<n;k++)vs[k]=Math.min(vs[k],Math.sqrt(vs[(k-1+n)%n]**2+2*11*dm));for(let k=n-1;k>=0;k--)vs[k]=Math.min(vs[k],Math.sqrt(vs[(k+1)%n]**2+2*42*dm))}
+ lapT=vs.reduce((a,v)=>a+dm/v,0);scale=lapT/15;
+ cur=-1;pos=reduce?sl[5]:0;place(pos);if(!reduce)hud(pos);
+}
+const show=j=>{if(j===cur)return;cur=j;const s=stations[j];
+ stations.forEach((_,k)=>$('st'+k).classList.toggle('on',k===j));
+ if(run&&!reduce){const c=$('st'+j).querySelector('circle'),r=document.createElementNS('http://www.w3.org/2000/svg','circle');
+  r.setAttribute('class','ring');r.setAttribute('cx',c.getAttribute('cx'));r.setAttribute('cy',c.getAttribute('cy'));r.setAttribute('r',13);
+  svg.insertBefore(r,car);setTimeout(()=>r.remove(),1000)}
+ $('station').innerHTML=`<h3>${s.n}</h3><p>${s.r}</p><div class="when">${s.w}</div><div class="ctl"><a href="#${s.id}">Mehr zu dieser Station</a></div>`};
+function place(l){l=((l%L)+L)%L;const a=tp.getPointAtLength(l),f=tp.getPointAtLength((l+14)%L),b0=tp.getPointAtLength((l-14+L)%L);
+ car.setAttribute('transform',`translate(${a.x} ${a.y}) scale(1.25) rotate(${Math.atan2(f.y-b0.y,f.x-b0.x)*180/Math.PI})`);
+ const tl=Math.min(l,220);$('trail').style.strokeDasharray=`0 ${l-tl} ${tl} ${L}`;
+ let j=sl.length-1;for(let k=0;k<sl.length;k++){if((l-sl[k]+L)%L<(l-sl[j]+L)%L)j=k}
+ show(j)}
+const vAt=l=>vs[Math.floor(((l%L)+L)%L/4)%vs.length];
+function hud(l){const a=tp.getPointAtLength(((l%L)+L)%L),v=vAt(l);
+ $('kmh').textContent=Math.round(v*3.6);
+ const tx=Math.min(925,Math.max(75,a.x)),ty=a.y<80?a.y+50:a.y-50;$('tag').setAttribute('transform',`translate(${tx} ${ty})`)}
+function tick(t){if(!run)return;const dt=last?Math.min(.05,(t-last)/1000):0;last=t;
+ if(t>hold){const v=vAt(pos);pos+=v*dt*scale/mpu}
+ if(pos>=L){load((T+1)%TRACKS.length);pos=0}
+ place(pos);hud(pos);requestAnimationFrame(tick)}
+load(0);if(run)requestAnimationFrame(tick);
 }
 </script>
 </body>
